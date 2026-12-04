@@ -1,0 +1,52 @@
+import type { CatalogueItem } from '../types';
+
+export const initialCatalogue: CatalogueItem[] = [
+  // 30-item Kirana Catalogue
+  { id: 'k-01', sku: 'KIR-ATT-05', name: 'Aashirvaad Shudh Chakki Atta', category: 'Staples', unit: 'kg', rate: 58, gstPercent: 0, stock: 120, lowStockThreshold: 25, mode: 'kirana' },
+  { id: 'k-02', sku: 'KIR-MLK-ND', name: 'Nandini GoodLife Milk 500ml', category: 'Dairy', unit: 'packet', rate: 28, gstPercent: 0, stock: 0, lowStockThreshold: 10, mode: 'kirana' },
+  { id: 'k-03', sku: 'KIR-MLK-AM', name: 'Amul Taaza Toned Milk 500ml', category: 'Dairy', unit: 'packet', rate: 32, gstPercent: 0, stock: 42, lowStockThreshold: 12, mode: 'kirana' },
+  { id: 'k-04', sku: 'KIR-OIL-FR', name: 'Fortune Sunlite Refined Oil 1L', category: 'Oils', unit: 'pouch', rate: 142, gstPercent: 5, stock: 34, lowStockThreshold: 10, mode: 'kirana' },
+  { id: 'k-05', sku: 'KIR-DAL-TR', name: 'Toor Dal Unpolished', category: 'Pulses', unit: 'kg', rate: 168, gstPercent: 0, stock: 45, lowStockThreshold: 15, mode: 'kirana' },
+  { id: 'k-06', sku: 'KIR-RIC-SN', name: 'Sona Masoori Aged Rice', category: 'Staples', unit: 'kg', rate: 64, gstPercent: 0, stock: 180, lowStockThreshold: 40, mode: 'kirana' },
+  { id: 'k-07', sku: 'KIR-SUG-01', name: 'Madhur Pure Sugar', category: 'Staples', unit: 'kg', rate: 48, gstPercent: 0, stock: 65, lowStockThreshold: 20, mode: 'kirana' },
+  { id: 'k-08', sku: 'KIR-TEA-RB', name: 'Brooke Bond Red Label Tea 250g', category: 'Beverages', unit: 'pack', rate: 145, gstPercent: 5, stock: 18, lowStockThreshold: 8, mode: 'kirana' },
+  { id: 'k-09', sku: 'KIR-COF-BR', name: 'Bru Instant Coffee 100g', category: 'Beverages', unit: 'jar', rate: 210, gstPercent: 18, stock: 9, lowStockThreshold: 6, mode: 'kirana' },
+  { id: 'k-10', sku: 'KIR-SLT-TT', name: 'Tata Salt Iodized 1kg', category: 'Staples', unit: 'pack', rate: 28, gstPercent: 0, stock: 54, lowStockThreshold: 15, mode: 'kirana' },
+  { id: 'k-11', sku: 'KIR-GHE-AM', name: 'Amul Pure Ghee 500ml', category: 'Dairy', unit: 'tin', rate: 315, gstPercent: 12, stock: 7, lowStockThreshold: 8, mode: 'kirana' },
+  { id: 'k-12', sku: 'KIR-CRD-ND', name: 'Nandini Curd 400g', category: 'Dairy', unit: 'packet', rate: 26, gstPercent: 0, stock: 22, lowStockThreshold: 10, mode: 'kirana' },
+  { id: 'k-13', sku: 'KIR-DAL-MN', name: 'Moong Dal Yellow Split', category: 'Pulses', unit: 'kg', rate: 138, gstPercent: 0, stock: 28, lowStockThreshold: 10, mode: 'kirana' },
+  { id: 'k-14', sku: 'KIR-DAL-CH', name: 'Chana Dal Premium', category: 'Pulses', unit: 'kg', rate: 98, gstPercent: 0, stock: 31, lowStockThreshold: 10, mode: 'kirana' },
+  { id: 'k-15', sku: 'KIR-POH-01', name: 'Thick Poha (Avalakki) 1kg', category: 'Staples', unit: 'pack', rate: 62, gstPercent: 0, stock: 19, lowStockThreshold: 8, mode: 'kirana' },
+  { id: 'k-16', sku: 'KIR-RAV-01', name: 'Bombay Rava / Sooji 1kg', category: 'Staples', unit: 'pack', rate: 56, gstPercent: 0, stock: 24, lowStockThreshold: 10, mode: 'kirana' },
+  { id: 'k-17', sku: 'KIR-BES-01', name: 'Rajdhani Besan 500g', category: 'Staples', unit: 'pack', rate: 65, gstPercent: 0, stock: 16, lowStockThreshold: 8, mode: 'kirana' },
+  { id: 'k-18', sku: 'KIR-TRM-EV', name: 'Everest Turmeric Powder 200g', category: 'Spices', unit: 'pack', rate: 68, gstPercent: 5, stock: 14, lowStockThreshold: 6, mode: 'kirana' },
+  { id: 'k-19', sku: 'KIR-CHL-EV', name: 'Everest Tikhalal Chilli Powder 200g', category: 'Spices', unit: 'pack', rate: 94, gstPercent: 5, stock: 5, lowStockThreshold: 6, mode: 'kirana' },
+  { id: 'k-20', sku: 'KIR-GRM-MD', name: 'MDH Garam Masala 100g', category: 'Spices', unit: 'pack', rate: 86, gstPercent: 5, stock: 11, lowStockThreshold: 5, mode: 'kirana' },
+  { id: 'k-21', sku: 'KIR-BIS-PL', name: 'Parle-G Gold Biscuits 200g', category: 'Snacks', unit: 'pack', rate: 25, gstPercent: 18, stock: 48, lowStockThreshold: 15, mode: 'kirana' },
+  { id: 'k-22', sku: 'KIR-BIS-GD', name: 'Britannia Good Day Butter 200g', category: 'Snacks', unit: 'pack', rate: 40, gstPercent: 18, stock: 30, lowStockThreshold: 12, mode: 'kirana' },
+  { id: 'k-23', sku: 'KIR-NDL-MG', name: 'Maggi 2-Minute Masala 4-Pack', category: 'Snacks', unit: 'pack', rate: 56, gstPercent: 18, stock: 36, lowStockThreshold: 12, mode: 'kirana' },
+  { id: 'k-24', sku: 'KIR-SOP-DT', name: 'Dettol Original Soap 125g (4-Pack)', category: 'Personal Care', unit: 'bundle', rate: 160, gstPercent: 18, stock: 13, lowStockThreshold: 6, mode: 'kirana' },
+  { id: 'k-25', sku: 'KIR-PST-CL', name: 'Colgate Strong Teeth 200g', category: 'Personal Care', unit: 'tube', rate: 112, gstPercent: 18, stock: 21, lowStockThreshold: 8, mode: 'kirana' },
+  { id: 'k-26', sku: 'KIR-DET-SR', name: 'Surf Excel Easy Wash 1kg', category: 'Home Care', unit: 'pack', rate: 135, gstPercent: 18, stock: 4, lowStockThreshold: 8, mode: 'kirana' },
+  { id: 'k-27', sku: 'KIR-DSH-VM', name: 'Vim Dishwash Gel 500ml', category: 'Home Care', unit: 'bottle', rate: 105, gstPercent: 18, stock: 17, lowStockThreshold: 6, mode: 'kirana' },
+  { id: 'k-28', sku: 'KIR-OIL-MS', name: 'Dhara Kachi Ghani Mustard Oil 1L', category: 'Oils', unit: 'bottle', rate: 165, gstPercent: 5, stock: 15, lowStockThreshold: 6, mode: 'kirana' },
+  { id: 'k-29', sku: 'KIR-JGR-01', name: 'Organic Kolhapur Jaggery', category: 'Staples', unit: 'kg', rate: 78, gstPercent: 0, stock: 20, lowStockThreshold: 8, mode: 'kirana' },
+  { id: 'k-30', sku: 'KIR-PND-01', name: 'Raw Peanuts (Shengdana)', category: 'Pulses', unit: 'kg', rate: 145, gstPercent: 0, stock: 12, lowStockThreshold: 6, mode: 'kirana' },
+
+  // Print Shop Rate Card
+  { id: 'p-01', sku: 'PRT-FLY-A5', name: 'A5 Colour Flyer (130gsm Art Paper, Single Side)', category: 'Flyers', unit: 'piece', rate: 4.5, gstPercent: 18, stock: 5000, lowStockThreshold: 500, mode: 'print' },
+  { id: 'p-02', sku: 'PRT-FLY-A4', name: 'A4 Colour Flyer (130gsm Art Paper, Single Side)', category: 'Flyers', unit: 'piece', rate: 7.0, gstPercent: 18, stock: 3200, lowStockThreshold: 500, mode: 'print' },
+  { id: 'p-03', sku: 'PRT-VC-350', name: 'Visiting Cards (350gsm Matte Laminated)', category: 'Cards', unit: 'box (100)', rate: 280, gstPercent: 18, stock: 40, lowStockThreshold: 10, mode: 'print' },
+  { id: 'p-04', sku: 'PRT-LTH-100', name: 'A4 Letterheads (100gsm Bond Paper)', category: 'Stationery', unit: 'sheet', rate: 5.5, gstPercent: 18, stock: 2400, lowStockThreshold: 400, mode: 'print' },
+  { id: 'p-05', sku: 'PRT-BNR-VNL', name: 'Star Flex / Vinyl Banner Printing', category: 'Signage', unit: 'sq.ft', rate: 32, gstPercent: 18, stock: 850, lowStockThreshold: 150, mode: 'print' },
+  { id: 'p-06', sku: 'PRT-STK-DIE', name: 'Die-Cut Waterproof Product Stickers (3x3 in)', category: 'Packaging', unit: 'piece', rate: 6.0, gstPercent: 18, stock: 1800, lowStockThreshold: 300, mode: 'print' },
+  { id: 'p-07', sku: 'PRT-BOX-KRF', name: 'Custom Kraft Corrugated Box (Medium)', category: 'Packaging', unit: 'piece', rate: 24, gstPercent: 18, stock: 120, lowStockThreshold: 100, mode: 'print' },
+  { id: 'p-08', sku: 'PRT-DES-SET', name: 'Print-Ready Artwork & Layout Setup', category: 'Design', unit: 'job', rate: 250, gstPercent: 18, stock: 999, lowStockThreshold: 0, mode: 'print' },
+
+  // Wholesaler Bulk Items
+  { id: 'w-01', sku: 'WHL-RIC-25', name: 'Sona Masoori Rice (25kg Bag)', category: 'Bulk Staples', unit: 'bag', rate: 1450, gstPercent: 0, stock: 48, lowStockThreshold: 12, mode: 'wholesaler' },
+  { id: 'w-02', sku: 'WHL-ATT-50', name: 'Chakki Fresh Atta (50kg Sack)', category: 'Bulk Staples', unit: 'sack', rate: 2350, gstPercent: 0, stock: 26, lowStockThreshold: 8, mode: 'wholesaler' },
+  { id: 'w-03', sku: 'WHL-OIL-15', name: 'Sunflower Refined Oil (15L Tin)', category: 'Bulk Oils', unit: 'tin', rate: 1980, gstPercent: 5, stock: 19, lowStockThreshold: 8, mode: 'wholesaler' },
+  { id: 'w-04', sku: 'WHL-SUG-50', name: 'M-30 White Crystal Sugar (50kg Bag)', category: 'Bulk Staples', unit: 'bag', rate: 2150, gstPercent: 0, stock: 14, lowStockThreshold: 10, mode: 'wholesaler' },
+  { id: 'w-05', sku: 'WHL-DAL-30', name: 'Toor Dal Fatka Grade (30kg Bag)', category: 'Bulk Pulses', unit: 'bag', rate: 4650, gstPercent: 0, stock: 9, lowStockThreshold: 6, mode: 'wholesaler' },
+];
