@@ -1,0 +1,14 @@
+backend/.env
+frontend/.env
+frontend/node_modules/
+frontend/dist/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+backend/.venv/
+backend/.pytest_cache/
+backend/data/*.db-shm
+backend/data/*.db-wal
+backend/data/*.db
+backend/data/*.sqlite
+backend/data/*.sqlite3

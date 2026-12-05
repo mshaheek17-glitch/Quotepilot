@@ -1,0 +1,14 @@
+{
+  "list1": {
+    "filename": "list1.png",
+    "items": ["2 kg aata", "1 pkt dudh", "1 tel", "6 anda", "1 kg chini"]
+  },
+  "list2": {
+    "filename": "list2.png",
+    "items": ["5 kg chawal", "1 L oil", "2 pkt chai patti", "1 dal", "3 sabun"]
+  },
+  "list3": {
+    "filename": "list3.png",
+    "items": ["10 pkt biscuit", "2 kg namak", "1 haldi", "4 maggi", "1 doodh"]
+  }
+}

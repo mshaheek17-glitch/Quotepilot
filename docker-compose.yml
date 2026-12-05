@@ -1,0 +1,58 @@
+services:
+  api:
+    build: ./backend
+    env_file:
+      - ./backend/.env
+    environment:
+      DATABASE_URL: sqlite:////app/data/quotepilot.db
+      FRONTEND_ORIGIN: http://localhost:5173
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./backend/data:/app/data
+    command: sh -c "python seed.py && uvicorn quotepilot.main:app --host 0.0.0.0 --port 8000"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/api/health')"]
+      interval: 10s
+      timeout: 3s
+      retries: 10
+  frontend:
+    build: ./frontend
+    env_file:
+      - ./backend/.env
+    environment:
+      VITE_API_BASE_URL: http://localhost:8000/api
+    ports:
+      - "5173:5173"
+    volumes:
+      - ./frontend:/app
+      - /app/node_modules
+    depends_on:
+      api:
+        condition: service_healthy
+  telegram:
+    build: ./backend
+    env_file:
+      - ./backend/.env
+    environment:
+      DATABASE_URL: sqlite:////app/data/quotepilot.db
+    volumes:
+      - ./backend/data:/app/data
+    command: python telegram_bot.py
+    depends_on:
+      api:
+        condition: service_healthy
+    profiles: [integrations]
+  scheduler:
+    build: ./backend
+    env_file:
+      - ./backend/.env
+    environment:
+      DATABASE_URL: sqlite:////app/data/quotepilot.db
+    volumes:
+      - ./backend/data:/app/data
+    command: python scheduler.py
+    depends_on:
+      api:
+        condition: service_healthy
+    profiles: [integrations]

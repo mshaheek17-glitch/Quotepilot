@@ -1,0 +1,39 @@
+sku,name,aliases,unit,rate,stock,low_stock_threshold,category,gst_percent
+FLY-A4-BW,A4 black and white flyer,flyer a4 bw|pamphlet|flyers,piece,2.5,5000,5,printing,5
+FLY-A4-C,A4 colour flyer,colour flyer|color flyer,piece,5,3000,5,printing,5
+FLY-A5-BW,A5 black and white flyer,a5 flyer,piece,1.8,5000,5,printing,5
+FLY-A5-C,A5 colour flyer,a5 colour flyer,piece,3.5,3000,5,printing,5
+BAN-6X3,Banner 6x3 ft,flex banner|banner,piece,650,30,5,printing,5
+G013,Bath soap,sabun|साबुन,piece,35,45,5,household,5
+G018,Biscuits glucose,parle g|biscuit|बिस्कुट,packet,10,90,5,snacks,5
+G019,Bread,pav|ब्रेड,loaf,40,12,5,bakery,5
+G009,Chana dal,gram dal,kg,92,30,5,pulses,5
+G012,Coffee 100g,कॉफी,packet,95,15,5,beverages,5
+G026,Coriander powder,dhania powder|धनिया,100g pack,28,25,5,spices,5
+G029,Curd 500g,dahi|दही,cup,35,14,5,dairy,5
+G014,Detergent powder 1kg,washing powder|surf,packet,110,20,5,household,5
+G015,Dishwash bar,bartan soap,piece,25,32,5,household,5
+G020,Eggs,anda|अंडा,piece,7,120,5,dairy,5
+G028,Jaggery,gur|गुड़,kg,65,18,5,staples,5
+G004,Milk 500ml packet,milk|doodh|दूध|ಹಾಲು|பால்|పాలు,packet,28,0,5,dairy,5
+G008,Moong dal,mung dal,kg,125,28,5,pulses,5
+G021,Onion,pyaz|प्याज,kg,38,50,5,produce,5
+G027,Peanuts,groundnut|moongfali|मूंगफली,kg,120,20,5,snacks,5
+G022,Potato,aloo|आलू,kg,32,55,5,produce,5
+QP-FLY-A4,QuotePilot sample A4 flyer,flyer|pamphlet,piece,7,1500,200,printing,5
+QP-OIL-1000,QuotePilot sample oil,oil|tel,litre,178,28,8,kirana,5
+G025,Red chilli powder,mirchi|मिर्च,100g pack,38,22,5,spices,5
+G002,Rice sona masuri,rice|chawal|चावल|ಅಕ್ಕಿ|அரிசி|బియ్యం|arisi|biyyam,kg,58,100,5,staples,5
+G010,Salt,namak|नमक,kg,20,70,5,staples,5
+G006,Sugar,cheeni|चीनी|ಸಕ್ಕರೆ|சர்க்கரை|చక్కెర,kg,46,60,5,staples,5
+G003,Sunflower oil 1L,oil|tel|तेल|ಸೂರ್ಯಕಾಂತಿ ಎಣ್ಣೆ|சூரியகாந்தி எண்ணெய்|పొద్దుతిరుగుడు నూనె,bottle,135,40,5,oil,5
+G011,Tea 250g,chai|चाय,packet,115,18,5,beverages,5
+G023,Tomato,tamatar|टमाटर,kg,30,40,5,produce,5
+G005,Toned milk 500ml packet,milk alternative|toned milk,packet,30,25,5,dairy,5
+G007,Toor dal,arhar dal|तूर दाल|ತೊಗರಿ ಬೇಳೆ|துவரம் பருப்பு|కందిపప్పు,kg,150,35,5,pulses,5
+G017,Toothbrush,brush,piece,25,36,5,personal care,5
+G016,Toothpaste 150g,paste,piece,78,24,5,personal care,5
+G024,Turmeric powder,haldi|हल्दी,100g pack,32,25,5,spices,5
+VC-500,Visiting cards 500,business cards|visiting card,box,450,100,5,printing,5
+G030,Water bottle 1L,paani|पानी,bottle,20,60,5,beverages,5
+G001,Wheat flour atta,atta|आटा|ಗೋಧಿ ಹಿಟ್ಟು|கோதுமை மாவு|గోధుమ పిండి|gehun atta,kg,42,80,5,staples,5
