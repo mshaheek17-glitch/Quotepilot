@@ -70,6 +70,10 @@ flowchart TD
 
 An alternative is only a proposed substitute until it is chosen and the revised draft passes checks. The owner still approves the resulting quote before it is sent.
 
+### Recorded workflow
+
+[Open the QuotePilot workflow video](demo/quotepilot-workflow.mp4) (`demo/quotepilot-workflow.mp4`). The original recording is stored without re-encoding.
+
 ## Architecture
 
 ```mermaid
