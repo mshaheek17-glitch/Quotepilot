@@ -36,43 +36,11 @@ QuotePilot is designed for one shop at a time. Its dashboard uses a shared stati
 
 ## Workflow
 
-```mermaid
-flowchart TD
-    A[Customer sends order] --> B{Entry point}
-    B -->|Telegram text, voice or photo| C[Telegram bot]
-    B -->|Dashboard demo request| D[FastAPI demo endpoint]
-    C --> E[Orchestrator reuses or opens an enquiry]
-    D --> E
-    E --> F[Intake extracts item facts]
-    F --> G{Required information missing?}
-    G -->|Yes| H[Ask one clarification question]
-    H --> I[Customer replies]
-    I --> F
-    G -->|No| J[Match catalogue SKU and read stock/rate]
-    J --> K{Item available?}
-    K -->|No| L[Offer a matching in-stock alternative]
-    L --> M{Customer chooses alternative?}
-    M -->|Yes| N[Replace line and reprice draft]
-    M -->|No or unclear| H
-    K -->|Yes| O[Calculate line totals, GST and grand total]
-    N --> O
-    O --> P[Run guardrails and save draft]
-    P --> Q{Blocking check failed?}
-    Q -->|Yes| R[Keep draft blocked; owner can edit]
-    R --> P
-    Q -->|No| S[Owner reviews exact draft]
-    S --> T{Owner action}
-    T -->|Edit| P
-    T -->|Reject| U[Save rejection]
-    T -->|Accept| V[Send approved quote when Telegram is configured]
-    V --> W[Create follow-up reminder]
-```
+<video src="https://github.com/Simaaqmoideen/Quotepilot/raw/refs/heads/main/demo/quotepilot-workflow.mp4" controls>
+  Your browser cannot play this video. [Open the workflow video](demo/quotepilot-workflow.mp4).
+</video>
 
 An alternative is only a proposed substitute until it is chosen and the revised draft passes checks. The owner still approves the resulting quote before it is sent.
-
-### Recorded workflow
-
-[Open the QuotePilot workflow video](demo/quotepilot-workflow.mp4) (`demo/quotepilot-workflow.mp4`). The original recording is stored without re-encoding.
 
 ## Architecture
 
