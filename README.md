@@ -36,9 +36,9 @@ QuotePilot is designed for one shop at a time. Its dashboard uses a shared stati
 
 ## Workflow
 
-<video src="https://github.com/Simaaqmoideen/Quotepilot/raw/refs/heads/main/demo/quotepilot-workflow.mp4" controls>
-  Your browser cannot play this video. [Open the workflow video](demo/quotepilot-workflow.mp4).
-</video>
+![QuotePilot agent workflow](demo/quotepilot-agent-workflow.png)
+
+[Open the workflow video](demo/quotepilot-workflow.mp4).
 
 An alternative is only a proposed substitute until it is chosen and the revised draft passes checks. The owner still approves the resulting quote before it is sent.
 
